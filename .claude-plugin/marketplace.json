@@ -12,10 +12,6 @@
       "source": "./plugins/bun-skills"
     },
     {
-      "name": "hono-skills",
-      "source": "./plugins/hono-skills"
-    },
-    {
       "name": "mojolicious-skills",
       "source": "./plugins/mojolicious-skills"
     },
